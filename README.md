@@ -14,7 +14,7 @@ This is an end-to-end data pipeline built as a portfolio project for the Google 
 
 
 
-\*\*\[Click here to view the live, interactive Looker Studio Dashboard]\*\*
+\*\*\[Click here to view the live, interactive Looker Studio Dashboard]([https_your_real_looker_studio_link...](https://lookerstudio.google.com/reporting/a3473af1-e656-4e9a-8017-596a4f820b33))\*\*
 
 
 
@@ -22,7 +22,7 @@ This is an end-to-end data pipeline built as a portfolio project for the Google 
 
 
 
-!\[Dashboard Screenshot](image\_of\_your\_dashboard.png)
+!\[Dashboard Screenshot](dashboard.png)
 
 
 
@@ -209,4 +209,5 @@ python scripts/forecast.py
 \### 4. Replicate the Dashboard
 
 The dashboard connects to a Google Sheet. To update it, run the master query in the pgAdmin Query Tool, export the results as `final\_youtube\_data.csv`, and upload/replace the data in the target Google Sheet.
+
 
